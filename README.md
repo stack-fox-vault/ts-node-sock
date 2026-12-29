@@ -1,0 +1,1 @@
+Reads Treesitter node telemetry streamed over a Unix socket in constant memory and prints summary node counts by type.
